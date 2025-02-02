@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netiqueta y Presencia Digital Profesional</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Modal de Bienvenida -->
+    <div id="modal-bienvenida" class="modal">
+        <div class="modal-contenido">
+            <h2>¡Bienvenido!</h2>
+            <iframe title="Principios de Nielsen" frameborder="0" width="100%" height="400px"
+                src="https://view.genially.com/679579faa7454fa9c828710f" allowfullscreen="true"></iframe>
+            <button id="cerrar-modal">Comencemos</button>
+        </div>
+    </div>
+
+    <!-- Contenedor Principal -->
+    <div class="oa-container">
+        <h1 class="titulo-oa">Netiqueta y Presencia Digital Profesional</h1>
+
+        <!-- Menú de Pestañas -->
+        <nav id="tab-menu">
+            <button class="tab active" data-tab="introduccion">
+                <span>Introducción</span>
+                <img class="tab-icon" src="Intro.png" alt="Introducción">
+            </button>
+
+            <button class="tab" data-tab="objetivos">
+                <span>Objetivos</span>
+                <img class="tab-icon" src="objeti.png" alt="Objetivos">
+            </button>
+
+            <button class="tab" data-tab="contenido">
+                <span>Contenido</span>
+                <img class="tab-icon" src="contenido.png" alt="Contenido">
+            </button>
+
+            <button class="tab" data-tab="actividades">
+                <span>Actividades</span>
+                <img class="tab-icon" src="acti.png" alt="Actividades">
+            </button>
+
+            <button class="tab" data-tab="autoevaluacion">
+                <span>Autoevaluación</span>
+                <img class="tab-icon" src="auto.png" alt="Autoevaluación">
+            </button>
+
+            <button class="tab" data-tab="bibliografia">
+                <span>Bibliografía</span>
+                <img class="tab-icon" src="biblio.png" alt="Bibliografía">
+            </button>
+
+        </nav>
+        <div class="scroll-container">
+            <main>
+                <section id="introduccion" class="tab-content active">
+                    <h2>Introducción</h2>
+                    <p>En un mundo cada vez más conectado, la manera en que nos comunicamos en entornos digitales tiene un
+                        impacto significativo en nuestra reputación y relaciones profesionales.</p>
+                </section>
+    
+                <section id="objetivos" class="tab-content">
+                    <h2>Objetivos</h2>
+                    <ul>
+                        <li>Comprender las normas de Netiqueta en diferentes entornos digitales.</li>
+                        <li>Identificar las características de una presencia digital profesional efectiva.</li>
+                        <li>Aplicar buenas prácticas para construir una identidad en línea positiva.</li>
+                    </ul>
+                </section>
+    
+                <section id="contenido" class="tab-content">
+                    <!-- Submenú de pestañas interno -->
+                    <nav id="sub-tab-menu">
+                        <span class="sub-tab active" data-subtab="subtema1">Subtema 1</span>
+                        <span class="sub-tab" data-subtab="subtema2">Subtema 2</span>
+                        <span class="sub-tab" data-subtab="subtema3">Subtema 3</span>
+                    </nav>
+                    <!-- Contenedor de los subtemas -->
+                    <div class="sub-tab-content active" id="subtema1">
+                        <h3>Subtema 1</h3>
+                        <p>Este es el contenido del subtema 1.</p>
+                    </div>
+    
+                    <div class="sub-tab-content" id="subtema2">
+                        <h3>Subtema 2</h3>
+                        <p>Contenido relevante para el subtema 2.</p>
+                    </div>
+    
+                    <div class="sub-tab-content" id="subtema3">
+                        <h3>Subtema 3</h3>
+                        <p>Información específica del subtema 3.</p>
+                    </div>
+                    </nav>
+    
+                    <!-- Contenido de cada subpestaña -->
+                    <div class="sub-tab-content active" id="subtema1">
+                        <h3>Subtema 1</h3>
+                        <p>Aquí puedes colocar el contenido o recursos adicionales referentes al primer subtema.</p>
+                    </div>
+    
+                    <div class="sub-tab-content" id="subtema2">
+                        <h3>Subtema 2</h3>
+                        <p>Aquí va la información del segundo subtema.</p>
+                    </div>
+    
+                    <div class="sub-tab-content" id="subtema3">
+                        <h3>Subtema 3</h3>
+                        <p>Detalle o materiales para el tercer subtema.</p>
+                    </div>
+                </section>
+    
+                <section id="actividades" class="tab-content">
+                    <h2>Actividades de Interacción</h2>
+                    <div id="juego">
+                        <h3>Juego: Identifica ejemplos de buena Netiqueta</h3>
+                        <p>Selecciona las tarjetas que representan buenas prácticas de Netiqueta.</p>
+                        <div id="tarjetas"></div>
+                        <button id="verificar">Verificar Respuestas</button>
+                        <p id="mensaje-juego"></p>
+                    </div>
+                </section>
+    
+                <section id="autoevaluacion" class="tab-content">
+                    <h2>Autoevaluación</h2>
+                    <ul id="preguntas"></ul>
+                    <button id="evaluar">Evaluar</button>
+                    <p id="resultado"></p>
+                </section>
+    
+                <section id="bibliografia" class="tab-content">
+                    <h2>Bibliografía</h2>
+                    <ul>
+                        <li>Netiquette Guidelines. Disponible en: <a href="https://www.example.com">example.com</a></li>
+                        <li>Building Your Professional Digital Presence. Disponible en: <a
+                                href="https://www.example.com">example.com</a></li>
+                    </ul>
+                </section>
+            </main>
+        </div>
+       
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
