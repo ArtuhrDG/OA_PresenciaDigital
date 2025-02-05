@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Netiqueta y Presencia Digital Profesional</title>
+    <title>Presencia Digital Profesional</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -15,14 +15,15 @@
         <div class="modal-contenido">
             <h2>¡Bienvenido!</h2>
             <iframe title="Principios de Nielsen" frameborder="0" width="100%" height="400px"
-                src="https://view.genially.com/679579faa7454fa9c828710f" allowfullscreen="true"></iframe>
+                src="https://view.genially.com/679579faa7454fa9c828710f" allowfullscreen="true">
+            </iframe>
             <button id="cerrar-modal">Comencemos</button>
         </div>
     </div>
 
     <!-- Contenedor Principal -->
     <div class="oa-container">
-        <h1 class="titulo-oa">Netiqueta y Presencia Digital Profesional</h1>
+        <h1 class="titulo-oa">Presencia Digital Profesional</h1>
 
         <!-- Menú de Pestañas -->
         <nav id="tab-menu">
@@ -122,17 +123,123 @@
                 </section>
     
                 <section id="actividades" class="tab-content">
-                    <h2>Actividades de Interacción</h2>
-                    <div id="juego">
-                        <h3>Juego: Identifica ejemplos de buena Netiqueta</h3>
-                        <p>Selecciona las tarjetas que representan buenas prácticas de Netiqueta.</p>
-                        <div id="tarjetas"></div>
-                        <button id="verificar">Verificar Respuestas</button>
-                        <p id="mensaje-juego"></p>
+                    <!-- Pantalla de Selección de Actividades -->
+                    <div id="seleccion-actividades" class="actividades-seleccion">
+                        <!-- Tarjeta para la Actividad H5P -->
+                        <div class="card" id="card-h5p">
+                            <div class="card-icon">
+                                <img src="DragDrop.png" alt="Actividad H5P">
+                            </div>
+                            <div class="card-title">Arrastra y Suelta</div>
+                        </div>
+                        <!-- Tarjeta para la Actividad en HTML -->
+                        <div class="card" id="card-html">
+                            <div class="card-icon">
+                                <img src="Select.png" alt="Actividad HTML">
+                            </div>
+                            <div class="card-title">Seleccionar</div>
+                        </div>
                     </div>
+                    
+                    <!-- Contenedor para la Actividad H5P (inicialmente oculto) -->
+                    <div id="actividad-h5p" class="actividad-view" style="display:none; position: relative;">
+                        <button class="back-button" id="back-h5p" aria-label="Regresar">&#8592;</button>
+                        <h3>Arrastra y Suelta</h3>
+                        <p class="intro-paragraph">
+                            Arrastra los elementos a las áreas correspondientes, para completar la actividad.
+                            <br>
+                            De las siguiente imágenes arrastra a su categoria correspondiente segun la forma en las que se puede construir <strong>"Presencia Digital"</strong>
+                        </p>
+                        <!-- Contenido de la actividad H5P -->
+                        <iframe src="https://h5p.org/h5p/embed/1518493" width="1090" height="730" frameborder="0" allowfullscreen="allowfullscreen" allow="geolocation *; microphone *; camera *; midi *; encrypted-media *" title="Presencia Digital Profesional"></iframe><script src="https://h5p.org/sites/all/modules/h5p/library/js/h5p-resizer.js" charset="UTF-8"></script>
+                    </div>
+                    <!-- Contenedor para la Actividad en HTML (inicialmente oculto) -->
+                    <div id="actividad-html" class="actividad-view" style="display:none; position: relative;">
+                        <button class="back-button" id="back-html" aria-label="Regresar">&#8592;</button>
+                        <p class="intro-paragraph">
+                            Selecciona la respuesta correcta para cada pregunta y presiona "Evaluar" para obtener tu puntaje.
+                        </p>
+                        <!-- Contenido de la actividad en HTML -->
+                        <div class="actividad-html-container">
+                            <h2>🎮 Juego de Redes Sociales</h2>
+                            <p>Selecciona la red social correcta para cada descripción y presiona "Verificar".</p>
+
+                            <div class="question">
+                                <select id="q1">
+                                    <option value="">Selecciona</option>
+                                    <option value="Facebook">Facebook</option>
+                                    <option value="Twitter">X (Twitter)</option>
+                                    <option value="Instagram">Instagram</option>
+                                    <option value="YouTube">YouTube</option>
+                                    <option value="TikTok">TikTok</option>
+                                </select>
+                                <span>Ideal para crear y participar en grupos profesionales, promocionar eventos y proyectos.</span>
+                            </div>
+
+                            <div class="question">
+                                <select id="q2">
+                                    <option value="">Selecciona</option>
+                                    <option value="Facebook">Facebook</option>
+                                    <option value="Twitter">X (Twitter)</option>
+                                    <option value="Instagram">Instagram</option>
+                                    <option value="YouTube">YouTube</option>
+                                    <option value="TikTok">TikTok</option>
+                                </select>
+                                <span>Perfecta para compartir noticias en tiempo real y generar conversaciones relevantes.</span>
+                            </div>
+
+                            <div class="question">
+                                <select id="q3">
+                                    <option value="">Selecciona</option>
+                                    <option value="Facebook">Facebook</option>
+                                    <option value="Twitter">X (Twitter)</option>
+                                    <option value="Instagram">Instagram</option>
+                                    <option value="YouTube">YouTube</option>
+                                    <option value="TikTok">TikTok</option>
+                                </select>
+                                <span>Esencial para mostrar contenido visual y construir una marca personal atractiva.</span>
+                            </div>
+
+                            <div class="question">
+                                <select id="q4">
+                                    <option value="">Selecciona</option>
+                                    <option value="Facebook">Facebook</option>
+                                    <option value="Twitter">X (Twitter)</option>
+                                    <option value="Instagram">Instagram</option>
+                                    <option value="YouTube">YouTube</option>
+                                    <option value="TikTok">TikTok</option>
+                                </select>
+                                <span>Excelente para crear contenido educativo, tutoriales y conferencias.</span>
+                            </div>
+
+                            <div class="question">
+                                <select id="q5">
+                                    <option value="">Selecciona</option>
+                                    <option value="Facebook">Facebook</option>
+                                    <option value="Twitter">X (Twitter)</option>
+                                    <option value="Instagram">Instagram</option>
+                                    <option value="YouTube">YouTube</option>
+                                    <option value="TikTok">TikTok</option>
+                                </select>
+                                <span>Útil para compartir contenido educativo y creativo en formato corto.</span>
+                            </div>
+
+                            <button id="verificar">✅ Verificar</button>
+                            <button id="reiniciar" style="display:none;">🔄 Volver a Intentar</button>
+
+                            
+                            <div id="puntaje"></div>
+                        </div>
+
+                        <audio id="audioCorrecto" src="https://www.myinstants.com/media/sounds/correct.mp3"></audio>
+                        <audio id="audioIncorrecto" src="https://www.myinstants.com/media/sounds/wrong.swf.mp3"></audio>
+                    
+                    </div>
+                    
                 </section>
     
                 <section id="autoevaluacion" class="tab-content">
+                    <!-- Preguntas de Autoevaluación -->
                     <h2>Autoevaluación</h2>
                     <ul id="preguntas"></ul>
                     <button id="evaluar">Evaluar</button>
@@ -153,6 +260,7 @@
     </div>
 
     <script src="main.js"></script>
+    <script src="actividades.js"></script>
 </body>
 
 </html>

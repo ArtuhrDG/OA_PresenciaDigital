@@ -401,41 +401,125 @@ button:hover {
     border-radius: 5px;
 }
 
-/*estilo desplegable para objetivos*/
-details summary {
-    color: #007bff;
+/* ------------------Estilos para la pantalla de selección de actividades------------- */
+.actividades-seleccion {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+  }
+  
+  /* Estilos para cada tarjeta de selección */
+  .card {
+    background: #ffffff;
+    border: 2px solid #1b2735;
+    border-radius: 10px;
+    width: 250px;
+    padding: 20px;
+    text-align: center;
     cursor: pointer;
-    font-size: 1.1rem;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .card-icon img {
+    width: 80px;
+    height: 80px;
+  }
+  
+  .card-title {
+    margin-top: 15px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #1b2735;
+  }
+  
+/* Estilos para el botón de regreso en la esquina superior izquierda */
+.back-button {
+    position: absolute;
+    top: -85px;  /* Ajuste de espacio desde la parte superior */
+    left: -35px; /* Ajuste de espacio desde la izquierda */
+    background: none;
+    border: none;
+    font-size: 2rem;  /* Tamaño adecuado para el ícono */
+    color: #1b2735;   /* Color acorde a la paleta de la aplicación */
+    cursor: pointer;
+    z-index: 10;      /* Asegura que el botón esté por encima del contenido */
+  }
+  
+  .back-button:hover {
+    color: #548aff;  /* Opcional: cambio de color al pasar el mouse para feedback visual */
+  }
+  
+  /* Estilos para las vistas de actividad */
+  .actividad-view {
+    margin-top: 20px;
+  }
+
+  /* Estilos para la actividad HTML */
+.actividad-html-container {
+    max-width: 700px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+.actividad-html-container h2 {
+    text-align: center;
+}
+
+.actividad-html-container .question {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    background: #f9f9f9;
+    margin: 10px 0;
+    border-radius: 5px;
+}
+
+.actividad-html-container select {
+    padding: 8px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    margin-right: 10px;
+}
+
+.actividad-html-container button {
+    padding: 10px;
+    width: 100%;
+    background: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.actividad-html-container button:hover {
+    background: #218838;
+}
+
+.actividad-html-container .resultado {
+    font-weight: bold;
     margin-top: 10px;
-    border-radius: 5px;
-    list-style: none;
 }
 
-details summary:hover {
-    color: #0056b3;
+.actividad-html-container .correcto { color: green; }
+.actividad-html-container .incorrecto { color: red; }
+.actividad-html-container #puntaje {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
 }
 
-details[open] summary::after {
-    content: '\25BC'; /* Unicode character for down arrow */
-    font-size: 1rem;
-    color: #007bff;
-    position: absolute;
-    right: 10px;
-    transform: rotate(180deg); /* Rotate the arrow when open */
-}
 
-details summary::after {
-    content: '\25BC'; /* Unicode character for down arrow */
-    font-size: 1rem;
-    color: #007bff;
-    position: absolute;
-    right: 10px;
-    transition: transform 0.3s;
-}
 
-details p, details ul {
-    padding: 0 18px;
-    border-left: 5px solid #007bff;
-    margin-bottom: 10px;
-    border-radius: 5px;
-}
+  /*-------------------ESTILOS PARA CUESTIONARIO-------------------*/
