@@ -565,5 +565,60 @@ p {
     background-color: #ffffff; /* Color blanco para filas impares */
 }
 
+/*-------------------ESTILOS PARA CUESTIONARIO-------------------*/
+#cuestionario {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
 
-  /*-------------------ESTILOS PARA CUESTIONARIO-------------------*/
+.pregunta {
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+.pregunta p {
+    font-weight: bold;
+}
+
+.pregunta input[type="radio"],
+.pregunta input[type="text"],
+.pregunta input[type="checkbox"],
+.pregunta select {
+    margin-top: 10px;
+}
+
+.respuesta-correcta {
+    font-style: italic;
+    color: blue;
+    margin-top: 10px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button#comprobar-cuestionario {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+button#reiniciar-cuestionario {
+    background-color: #f44336;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+#puntaje-cuestionario {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 20px;
+}

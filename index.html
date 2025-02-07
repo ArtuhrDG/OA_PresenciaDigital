@@ -74,10 +74,10 @@
                     </p>
                     
                     <h2>Objetivos Específicos</h2>	
-                    <ul class="intro-paragraph">
-                        <li>Comprender la importancia de la presencia digital en el ámbito profesional y su impacto en la empleabilidad y el networking.</li>
-                        <li>Identificar herramientas y plataformas digitales clave para la construcción de una marca personal efectiva.</li>
-                        <li>Aplicar buenas prácticas para construir una identidad en línea positiva.</li>
+                    <ul>
+                        <li class="intro-paragraph">Comprender la importancia de la presencia digital en el ámbito profesional y su impacto en la empleabilidad y el networking.</li>
+                        <li class="intro-paragraph">Identificar herramientas y plataformas digitales clave para la construcción de una marca personal efectiva.</li>
+                        <li class="intro-paragraph">Aplicar buenas prácticas para construir una identidad en línea positiva.</li>
                     </ul>
                 </section>
     
@@ -447,15 +447,105 @@
                     </div>
                     
                 </section>
-    
+
                 <section id="autoevaluacion" class="tab-content">
-                    <!-- Preguntas de Autoevaluación -->
                     <h2>Autoevaluación</h2>
-                    <ul id="preguntas"></ul>
-                    <button id="evaluar">Evaluar</button>
-                    <p id="resultado"></p>
+                    <p class="intro-paragraph">
+                        A continuación, tiene un cuestioanrio con varias preguntas que le ayudaran a evaluar cuanto logro aprender con respecto a la tematica de <strong>"Presencia Digital Profesional"</strong> 
+                        Antes de comenzar, le recomendamos revisar el contenido del objeto de aprendizaje para asegurarse de tener los conocimientos necesarios.
+                        <strong>Recuerde: </strong> debe responder todas las preguntas antes de verificar sus respuestas y obtener su puntaje.
+                    </p>
+                    <h3>Prueba Final: Presencia Digital Profesional</h3>
+                    <form id="cuestionario" class="actividad-html-container">
+                        <div class="pregunta">
+                            <p>1. ¿Qué es la presencia digital?</p>
+                            <input type="radio" name="q1" value="a"> La cantidad de seguidores que tienes en redes sociales<br>
+                            <input type="radio" name="q1" value="b"> El conjunto de espacios que tu identidad ocupa en Internet<br>
+                            <input type="radio" name="q1" value="c"> La frecuencia con la que publicas contenido<br>
+                            <div class="respuesta-correcta" style="display:none;">Respuesta correcta: El conjunto de espacios que tu identidad ocupa en Internet</div>
+                        </div>
+                        <div class="pregunta">
+                            <p>2. ¿Qué es la identidad digital?</p>
+                            <input type="radio" name="q2" value="a"> La cantidad de amigos que tienes en Facebook<br>
+                            <input type="radio" name="q2" value="b"> El conjunto de huellas digitales que dejamos al interactuar en línea<br>
+                            <input type="radio" name="q2" value="c"> La cantidad de publicaciones que haces al día<br>
+                            <div class="respuesta-correcta" style="display:none;">Respuesta correcta: El conjunto de huellas digitales que dejamos al interactuar en línea</div>
+                        </div>
+                        <div class="pregunta">
+                            <p>3. ¿Cuál de los siguientes es un elemento clave de una buena presencia digital?</p>
+                            <input type="radio" name="q3" value="a"> Publicar frecuentemente sin importar el contenido<br>
+                            <input type="radio" name="q3" value="b"> Tener una foto de perfil profesional<br>
+                            <input type="radio" name="q3" value="c"> Evitar interactuar con otros usuarios<br>
+                            <div class="respuesta-correcta" style="display:none;">Respuesta correcta: Tener una foto de perfil profesional</div>
+                        </div>
+                        <div class="pregunta">
+                            <p>4. ¿Qué es la reputación online?</p>
+                            <input type="radio" name="q4" value="a"> La cantidad de amigos que tienes en Facebook<br>
+                            <input type="radio" name="q4" value="b"> La percepción pública de tu comportamiento y contenido en línea<br>
+                            <input type="radio" name="q4" value="c"> La cantidad de publicaciones que haces al día<br>
+                            <div class="respuesta-correcta" style="display:none;">Respuesta correcta: La percepción pública de tu comportamiento y contenido en línea</div>
+                        </div>
+                        <div class="pregunta">
+                            <p>5. ¿Cuál es una práctica recomendada para mantener la seguridad digital?</p>
+                            <input type="radio" name="q5" value="a"> Usar la misma contraseña para todas tus cuentas<br>
+                            <input type="radio" name="q5" value="b"> Compartir tus contraseñas con amigos<br>
+                            <input type="radio" name="q5" value="c"> Usar contraseñas fuertes y únicas para cada cuenta<br>
+                            <div class="respuesta-correcta" style="display:none;">Respuesta correcta: Usar contraseñas fuertes y únicas para cada cuenta</div>
+                        </div>
+                        <div class="pregunta">
+                            <p>6. ¿Es importante revisar la configuración de privacidad en tus redes sociales? (Verdadero/Falso)</p>
+                            <input type="radio" name="q6" value="a"> Verdadero<br>
+                            <input type="radio" name="q6" value="b"> Falso<br>
+                            <div class="respuesta-correcta" style="display:none;">Respuesta correcta: Verdadero</div>
+                        </div>
+                        <div class="pregunta">
+                            <p>7. ¿Qué herramienta puede ayudarte a gestionar tu presencia digital profesional?</p>
+                            <input type="radio" name="q7" value="a"> LinkedIn<br>
+                            <input type="radio" name="q7" value="b"> Instagram<br>
+                            <input type="radio" name="q7" value="c"> TikTok<br>
+                            <div class="respuesta-correcta" style="display:none;">Respuesta correcta: LinkedIn</div>
+                        </div>
+                        <div class="pregunta">
+                            <p>8. Selecciona las plataformas que son redes sociales profesionales:</p>
+                            <input type="checkbox" name="q8" value="LinkedIn"> LinkedIn<br>
+                            <input type="checkbox" name="q8" value="GitHub"> GitHub<br>
+                            <input type="checkbox" name="q8" value="Facebook"> Facebook<br>
+                            <input type="checkbox" name="q8" value="Instagram"> Instagram<br>
+                            <div class="respuesta-correcta" style="display:none;">Respuestas correctas: LinkedIn, GitHub</div>
+                        </div>
+                        <div class="pregunta">
+                            <p>9. ¿Por qué es importante tener una buena presencia digital profesional?</p>
+                            <input type="radio" name="q9" value="a"> Porque puede influir en las oportunidades laborales<br>
+                            <input type="radio" name="q9" value="b"> Porque es divertido<br>
+                            <input type="radio" name="q9" value="c"> Porque todos lo hacen<br>
+                            <div class="respuesta-correcta" style="display:none;">Respuesta correcta: Porque puede influir en las oportunidades laborales</div>
+                        </div>
+                        <div class="pregunta">
+                            <p>10. Selecciona la herramienta para medir tu reputación online:</p>
+                            <select name="q10">
+                                <option value="">Selecciona</option>
+                                <option value="Google Alerts">Google Alerts</option>
+                                <option value="Facebook">Facebook</option>
+                                <option value="Instagram">Instagram</option>
+                            </select>
+                            <div class="respuesta-correcta" style="display:none;">Respuesta correcta: Google Alerts</div>
+                        </div>
+                        <div class="pregunta">
+                            <p>11. Completa la frase: Un portafolio digital es una colección de _______ y logros profesionales presentados en línea.</p>
+                            <input type="text" name="q11"><br>
+                            <div class="respuesta-correcta" style="display:none;">Respuesta correcta: trabajos</div>
+                        </div>
+                        <div class="pregunta">
+                            <p>12. Completa la frase: La identidad digital es el conjunto de _______ digitales que dejamos al interactuar en línea.</p>
+                            <input type="text" name="q12"><br>
+                            <div class="respuesta-correcta" style="display:none;">Respuesta correcta: huellas</div>
+                        </div>
+                        <button type="button" id="comprobar-cuestionario">✅ Comprobar</button>
+                        <button type="button" id="reiniciar-cuestionario" style="display:none;">🔃Volver a intentar</button>
+                        <div id="puntaje-cuestionario"></div>
+                    </form>
                 </section>
-    
+
                 <section id="bibliografia" class="tab-content">
                     <h2>Bibliografía</h2>
                     <ul>
@@ -484,6 +574,7 @@
 
     <script src="main.js"></script>
     <script src="actividades.js"></script>
+    <script src="cuestionario.js"></script>
 </body>
 
 </html>

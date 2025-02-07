@@ -1,104 +1,108 @@
-document.addEventListener("DOMContentLoaded", function() {
+document.getElementById('comprobar-cuestionario').addEventListener('click', function() {
     const respuestasCorrectas = {
         q1: 'b',
-        q2: 'f',
-        q3: 'percepción',
+        q2: 'b',
+        q3: 'b',
         q4: 'b',
-        q5: ['b', 'd'],
-        q6: 'c',
+        q5: 'c',
+        q6: 'a',
         q7: 'a',
-        q8: 'representación',
-        q9: 'f',
-        q10: 'b'
+        q8: ['LinkedIn', 'GitHub'],
+        q9: 'a',
+        q10: 'Google Alerts',
+        q11: 'trabajos',
+        q12: 'huellas'
     };
 
-    const retroalimentacion = {
-        q1: 'La imagen y reputación que un profesional proyecta en línea.',
-        q2: 'Falso. Ambas identidades son importantes, pero tienen diferentes enfoques.',
-        q3: 'La percepción que otros tienen de ti en línea.',
-        q4: 'Mantener un perfil actualizado y profesional.',
-        q5: 'Usar contraseñas fuertes y únicas, y activar la autenticación de dos factores.',
-        q6: 'Todas las anteriores.',
-        q7: 'Para mejorar la visibilidad y oportunidades laborales.',
-        q8: 'La representación de una persona en el mundo digital.',
-        q9: 'Falso. La seguridad digital es importante para todos.',
-        q10: 'Interactuar de manera respetuosa y profesional.'
-    };
+    const preguntas = document.querySelectorAll('.pregunta');
+    let allAnswered = true;
 
-    document.getElementById("comprobar").addEventListener("click", function() {
-        const formulario = document.getElementById("cuestionario");
-        const resultado = document.getElementById("resultado");
-        let todasRespondidas = true;
-        let respuestasUsuario = {};
-        let feedback = '';
+    preguntas.forEach(pregunta => {
+        const inputs = pregunta.querySelectorAll('input[type="radio"], input[type="text"], input[type="checkbox"], select');
+        let answered = false;
 
-        for (let [pregunta, respuesta] of Object.entries(respuestasCorrectas)) {
-            const opciones = formulario.elements[pregunta];
-            if (opciones) {
-                if (opciones.type === 'radio' || opciones.type === 'checkbox') {
-                    let respondida = false;
-                    for (let opcion of opciones) {
-                        if (opcion.checked) {
-                            respondida = true;
-                            if (opciones.type === 'checkbox') {
-                                if (!respuestasUsuario[pregunta]) {
-                                    respuestasUsuario[pregunta] = [];
-                                }
-                                respuestasUsuario[pregunta].push(opcion.value);
-                            } else {
-                                respuestasUsuario[pregunta] = opcion.value;
-                            }
-                        }
-                    }
-                    if (!respondida) {
-                        todasRespondidas = false;
-                        break;
-                    }
-                } else if (opciones.type === 'text') {
-                    if (opciones.value.trim() === '') {
-                        todasRespondidas = false;
-                        break;
-                    } else {
-                        respuestasUsuario[pregunta] = opciones.value.trim().toLowerCase();
-                    }
-                }
+        inputs.forEach(input => {
+            if (input.type === 'radio' && input.checked) {
+                answered = true;
+            } else if (input.type === 'text' && input.value.trim() !== '') {
+                answered = true;
+            } else if (input.type === 'checkbox' && input.checked) {
+                answered = true;
+            } else if (input.tagName === 'SELECT' && input.value !== '') {
+                answered = true;
             }
-        }
+        });
 
-        if (!todasRespondidas) {
-            alert("Por favor, responde todas las preguntas antes de comprobar.");
-            return;
+        if (!answered) {
+            allAnswered = false;
         }
+    });
 
-        let correctas = 0;
-        for (let [pregunta, respuesta] of Object.entries(respuestasCorrectas)) {
-            if (Array.isArray(respuesta)) {
-                if (JSON.stringify(respuestasUsuario[pregunta]) === JSON.stringify(respuesta)) {
-                    correctas++;
-                    feedback += `<p>Pregunta ${pregunta.slice(1)}: Correcto</p>`;
-                } else {
-                    feedback += `<p>Pregunta ${pregunta.slice(1)}: Incorrecto. Respuesta correcta: ${retroalimentacion[pregunta]}</p>`;
+    if (!allAnswered) {
+        alert('Por favor, responde todas las preguntas.');
+    } else {
+        let correctAnswers = 0;
+
+        preguntas.forEach(pregunta => {
+            const inputs = pregunta.querySelectorAll('input[type="radio"], input[type="text"], input[type="checkbox"], select');
+            let respuestaSeleccionada = '';
+
+            inputs.forEach(input => {
+                if (input.type === 'radio' && input.checked) {
+                    respuestaSeleccionada = input.value;
+                } else if (input.type === 'text' && input.value.trim() !== '') {
+                    respuestaSeleccionada = input.value.trim();
+                } else if (input.type === 'checkbox' && input.checked) {
+                    if (!respuestaSeleccionada) {
+                        respuestaSeleccionada = [];
+                    }
+                    respuestaSeleccionada.push(input.value);
+                } else if (input.tagName === 'SELECT' && input.value !== '') {
+                    respuestaSeleccionada = input.value;
                 }
+            });
+
+            const correcta = respuestasCorrectas[pregunta.querySelector('input, select').name];
+            if (Array.isArray(correcta)) {
+                if (JSON.stringify(respuestaSeleccionada.sort()) === JSON.stringify(correcta.sort())) {
+                    pregunta.style.borderColor = 'green';
+                    correctAnswers++;
+                } else {
+                    pregunta.style.borderColor = 'red';
+                }
+            } else if (respuestaSeleccionada.toLowerCase() === correcta.toLowerCase()) {
+                pregunta.style.borderColor = 'green';
+                correctAnswers++;
             } else {
-                if (respuestasUsuario[pregunta] === respuesta) {
-                    correctas++;
-                    feedback += `<p>Pregunta ${pregunta.slice(1)}: Correcto</p>`;
-                } else {
-                    feedback += `<p>Pregunta ${pregunta.slice(1)}: Incorrecto. Respuesta correcta: ${retroalimentacion[pregunta]}</p>`;
-                }
+                pregunta.style.borderColor = 'red';
             }
-        }
+            pregunta.querySelector('.respuesta-correcta').style.display = 'block';
+        });
 
-        resultado.innerHTML = `Has respondido correctamente ${correctas} de ${Object.keys(respuestasCorrectas).length} preguntas.<br>${feedback}`;
-        document.getElementById("comprobar").style.display = "none";
-        document.getElementById("reiniciar").style.display = "inline-block";
+        document.getElementById('comprobar-cuestionario').style.display = 'none';
+        document.getElementById('reiniciar-cuestionario').style.display = 'block';
+        document.getElementById('puntaje-cuestionario').innerText = `🎯 Puntuación: ${correctAnswers} / ${preguntas.length}`;
+    }
+});
+
+document.getElementById('reiniciar-cuestionario').addEventListener('click', function() {
+    const preguntas = document.querySelectorAll('.pregunta');
+    preguntas.forEach(pregunta => {
+        pregunta.style.borderColor = '#ccc';
+        pregunta.querySelector('.respuesta-correcta').style.display = 'none';
+        const inputs = pregunta.querySelectorAll('input[type="radio"], input[type="text"], input[type="checkbox"], select');
+        inputs.forEach(input => {
+            if (input.type === 'radio' || input.type === 'checkbox') {
+                input.checked = false;
+            } else if (input.type === 'text') {
+                input.value = '';
+            } else if (input.tagName === 'SELECT') {
+                input.value = '';
+            }
+        });
     });
 
-    document.getElementById("reiniciar").addEventListener("click", function() {
-        const formulario = document.getElementById("cuestionario");
-        formulario.reset();
-        document.getElementById("resultado").innerHTML = '';
-        document.getElementById("comprobar").style.display = "inline-block";
-        document.getElementById("reiniciar").style.display = "none";
-    });
+    document.getElementById('comprobar-cuestionario').style.display = 'block';
+    document.getElementById('reiniciar-cuestionario').style.display = 'none';
+    document.getElementById('puntaje-cuestionario').innerText = '';
 });
