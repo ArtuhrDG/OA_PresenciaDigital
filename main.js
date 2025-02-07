@@ -130,3 +130,4 @@ document.addEventListener("DOMContentLoaded", () => {
     // Mostrar por defecto el primer subtema
     showSubTab("subtema1");
 });
+

@@ -22,13 +22,13 @@ document.addEventListener("DOMContentLoaded", function() {
     document.getElementById("verificar").addEventListener("click", function() {
         verificar();
         document.getElementById("verificar").style.display = "none";
-        document.getElementById("reiniciar-html").style.display = "inline-block";
+        document.getElementById("reiniciar").style.display = "inline-block";
     });
 
-    document.getElementById("reiniciar-html").addEventListener("click", function() {
+    document.getElementById("reiniciar").addEventListener("click", function() {
         reiniciar();
         document.getElementById("verificar").style.display = "inline-block";
-        document.getElementById("reiniciar-html").style.display = "none";
+        document.getElementById("reiniciar").style.display = "none";
     });
 });
 
