@@ -74,10 +74,10 @@
                     </p>
                     
                     <h2>Objetivos Específicos</h2>	
-                    <ul class="intro-paragraph">
-                        <li>Comprender la importancia de la presencia digital en el ámbito profesional y su impacto en la empleabilidad y el networking.</li>
-                        <li>Identificar herramientas y plataformas digitales clave para la construcción de una marca personal efectiva.</li>
-                        <li>Aplicar buenas prácticas para construir una identidad en línea positiva.</li>
+                    <ul>
+                        <li class="intro-paragraph">Comprender la importancia de la presencia digital en el ámbito profesional y su impacto en la empleabilidad y el networking.</li>
+                        <li class="intro-paragraph">Identificar herramientas y plataformas digitales clave para la construcción de una marca personal efectiva.</li>
+                        <li class="intro-paragraph">Aplicar buenas prácticas para construir una identidad en línea positiva.</li>
                     </ul>
                 </section>
     
@@ -225,7 +225,7 @@
                             </div>
 
                             <button id="verificar">✅ Verificar</button>
-                            <button id="reiniciar" style="display:none;">🔄 Volver a Intentar</button>
+                            <button id="reiniciar-html" style="display:none;">🔄 Volver a Intentar</button>
 
                             
                             <div id="puntaje"></div>
@@ -237,15 +237,114 @@
                     </div>
                     
                 </section>
-    
+
                 <section id="autoevaluacion" class="tab-content">
-                    <!-- Preguntas de Autoevaluación -->
-                    <h2>Autoevaluación</h2>
-                    <ul id="preguntas"></ul>
-                    <button id="evaluar">Evaluar</button>
-                    <p id="resultado"></p>
+                    <h3>Autoevaluación</h3>
+                    <div class="quiz-container">
+                        <form id="cuestionario">
+                            <!-- Pregunta 1 -->
+                            <div class="question" id="question-q1">
+                                <p>1. ¿Qué es la presencia digital profesional?</p>
+                                <select name="q1">
+                                    <option value="">Selecciona</option>
+                                    <option value="a">La forma en que nos mostramos en internet con un enfoque laboral.</option>
+                                    <option value="b">La forma en que nos mostramos en internet con un enfoque personal.</option>
+                                </select>
+                                <div class="feedback" id="retro-q1"></div>
+                            </div>
+            
+                            <!-- Pregunta 2 -->
+                            <div class="question" id="question-q2">
+                                <p>2. ¿Cuál es la diferencia entre identidad digital personal y profesional?</p>
+                                <select name="q2">
+                                    <option value="">Selecciona</option>
+                                    <option value="a">No hay diferencia.</option>
+                                    <option value="b">La identidad digital profesional se centra en la carrera y la reputación laboral.</option>
+                                </select>
+                                <div class="feedback" id="retro-q2"></div>
+                            </div>
+            
+                            <!-- Pregunta 3 -->
+                            <div class="question" id="question-q3">
+                                <p>3. Selecciona los elementos clave de una buena presencia digital (selección múltiple):</p>
+                                <label><input type="checkbox" name="q3" value="a"> Perfil actualizado en LinkedIn</label><br>
+                                <label><input type="checkbox" name="q3" value="b"> Fotos de vacaciones</label><br>
+                                <label><input type="checkbox" name="q3" value="c"> Contenido relevante en el campo laboral</label>
+                                <div class="feedback" id="retro-q3"></div>
+                            </div>
+            
+                            <!-- Pregunta 4 -->
+                            <div class="question" id="question-q4">
+                                <p>4. Verdadero o Falso: La reputación online es crucial para la seguridad digital.</p>
+                                <label><input type="radio" name="q4" value="true"> Verdadero</label><br>
+                                <label><input type="radio" name="q4" value="false"> Falso</label>
+                                <div class="feedback" id="retro-q4"></div>
+                            </div>
+            
+                            <!-- Pregunta 5 -->
+                            <div class="question" id="question-q5">
+                                <p>5. Completa: La __________ es cómo nos presentamos en línea en un contexto laboral.</p>
+                                <input type="text" name="q5">
+                                <div class="feedback" id="retro-q5"></div>
+                            </div>
+            
+                            <!-- Pregunta 6 -->
+                            <div class="question" id="question-q6">
+                                <p>6. ¿Cuál es una herramienta clave para una presencia digital efectiva?</p>
+                                <select name="q6">
+                                    <option value="">Selecciona</option>
+                                    <option value="a">Instagram</option>
+                                    <option value="b">LinkedIn</option>
+                                </select>
+                                <div class="feedback" id="retro-q6"></div>
+                            </div>
+            
+                            <!-- Pregunta 7 -->
+                            <div class="question" id="question-q7">
+                                <p>7. ¿Cuál es una buena práctica para mantener una presencia digital profesional?</p>
+                                <select name="q7">
+                                    <option value="">Selecciona</option>
+                                    <option value="a">Mantener un perfil actualizado y profesional.</option>
+                                    <option value="b">Compartir fotos personales.</option>
+                                </select>
+                                <div class="feedback" id="retro-q7"></div>
+                            </div>
+            
+                            <!-- Pregunta 8 -->
+                            <div class="question" id="question-q8">
+                                <p>8. ¿Por qué es importante tener una buena presencia digital profesional?</p>
+                                <select name="q8">
+                                    <option value="">Selecciona</option>
+                                    <option value="a">Para compartir fotos de vacaciones.</option>
+                                    <option value="b">Para seguir a celebridades.</option>
+                                    <option value="c">Para mejorar la visibilidad y oportunidades laborales.</option>
+                                </select>
+                                <div class="feedback" id="retro-q8"></div>
+                            </div>
+            
+                            <!-- Pregunta 9 -->
+                            <div class="question" id="question-q9">
+                                <p>9. Completa: La __________ es esencial para proteger nuestra reputación online.</p>
+                                <input type="text" name="q9">
+                                <div class="feedback" id="retro-q9"></div>
+                            </div>
+            
+                            <!-- Pregunta 10 -->
+                            <div class="question" id="question-q10">
+                                <p>10. Verdadero o Falso: La seguridad digital es importante solo para empresas.</p>
+                                <label><input type="radio" name="q10" value="true"> Verdadero</label><br>
+                                <label><input type="radio" name="q10" value="false"> Falso</label>
+                                <div class="feedback" id="retro-q10"></div>
+                            </div>
+            
+                            <!-- Botones -->
+                            <button type="button" id="comprobar">Comprobar</button>
+                            <button type="button" id="reiniciar" style="display:none;">Volver a Intentar</button>
+                        </form>
+                        <div id="resultado"></div>
+                    </div>
                 </section>
-    
+                
                 <section id="bibliografia" class="tab-content">
                     <h2>Bibliografía</h2>
                     <ul>
@@ -261,6 +360,8 @@
 
     <script src="main.js"></script>
     <script src="actividades.js"></script>
+    <script src="cuestionario.js"></script>
+    
 </body>
 
 </html>
