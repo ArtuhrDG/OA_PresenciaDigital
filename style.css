@@ -388,3 +388,49 @@ button:hover {
 .sub-tab-content.active {
     display: block;
 }
+
+/*estilo de imagen del contenido  */
+.contenedor_img {
+    display: flex;
+    justify-content: center; /* Centrar horizontalmente */
+    align-items: center; /* Centrar verticalmente */
+}
+
+/* Ajustar la imagen */
+.imagen {
+    width: 400px;
+    height: auto; /* Mantener la proporción */
+}
+
+/* Ajustar la imagen opcion mas pequeña */
+.imagen_1 {
+    width: 200px;
+    height: auto; /* Mantener la proporción */
+}
+
+/* estilo parrafo */
+p {
+    text-align: justify; /* texto justificado */
+}
+
+/* estilo para la tabla utilizado en la el contenido de ventajas y desventajas */
+.custom-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+.custom-table th, .custom-table td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: left;
+}
+.custom-table thead th {
+    background-color: #1b2735; /* Color azul oscuro */
+    color: white;
+}
+.custom-table tbody tr:nth-child(even) {
+    background-color: #f2f2f2; /* Color de fondo claro para filas pares */
+}
+.custom-table tbody tr:nth-child(odd) {
+    background-color: #ffffff; /* Color blanco para filas impares */
+}
