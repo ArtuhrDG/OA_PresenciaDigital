@@ -388,3 +388,237 @@ button:hover {
 .sub-tab-content.active {
     display: block;
 }
+
+/*estilo para el párrafo de introducción*/
+.intro-paragraph {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-left: 5px solid #007bff;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+
+/* ------------------Estilos para la pantalla de selección de actividades------------- */
+.actividades-seleccion {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+  }
+  
+  /* Estilos para cada tarjeta de selección */
+  .card {
+    background: #ffffff;
+    border: 2px solid #1b2735;
+    border-radius: 10px;
+    width: 250px;
+    padding: 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .card-icon img {
+    width: 80px;
+    height: 80px;
+  }
+  
+  .card-title {
+    margin-top: 15px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #1b2735;
+  }
+  
+/* Estilos para el botón de regreso en la esquina superior izquierda */
+.back-button {
+    position: absolute;
+    top: -85px;  /* Ajuste de espacio desde la parte superior */
+    left: -35px; /* Ajuste de espacio desde la izquierda */
+    background: none;
+    border: none;
+    font-size: 2rem;  /* Tamaño adecuado para el ícono */
+    color: #1b2735;   /* Color acorde a la paleta de la aplicación */
+    cursor: pointer;
+    z-index: 10;      /* Asegura que el botón esté por encima del contenido */
+  }
+  
+  .back-button:hover {
+    color: #548aff;  /* Opcional: cambio de color al pasar el mouse para feedback visual */
+  }
+  
+  /* Estilos para las vistas de actividad */
+  .actividad-view {
+    margin-top: 20px;
+  }
+
+  /* Estilos para la actividad HTML */
+.actividad-html-container {
+    max-width: 700px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+.actividad-html-container h2 {
+    text-align: center;
+}
+
+.actividad-html-container .question {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    background: #f9f9f9;
+    margin: 10px 0;
+    border-radius: 5px;
+}
+
+.actividad-html-container select {
+    padding: 8px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    margin-right: 10px;
+}
+
+.actividad-html-container button {
+    padding: 10px;
+    width: 100%;
+    background: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.actividad-html-container button:hover {
+    background: #218838;
+}
+
+.actividad-html-container .resultado {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.actividad-html-container .correcto { color: green; }
+.actividad-html-container .incorrecto { color: red; }
+.actividad-html-container #puntaje {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+/*estilo de imagen del contenido  */
+.contenedor_img {
+    display: flex;
+    justify-content: center; /* Centrar horizontalmente */
+    align-items: center; /* Centrar verticalmente */
+}
+
+/* Ajustar la imagen */
+.imagen {
+    width: 400px;
+    height: auto; /* Mantener la proporción */
+}
+
+/* Ajustar la imagen opcion mas pequeña */
+.imagen_1 {
+    width: 200px;
+    height: auto; /* Mantener la proporción */
+}
+
+/* estilo parrafo */
+p {
+    text-align: justify; /* texto justificado */
+}
+
+/* estilo para la tabla utilizado en la el contenido de ventajas y desventajas */
+.custom-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+.custom-table th, .custom-table td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: left;
+}
+.custom-table thead th {
+    background-color: #1b2735; /* Color azul oscuro */
+    color: white;
+}
+.custom-table tbody tr:nth-child(even) {
+    background-color: #f2f2f2; /* Color de fondo claro para filas pares */
+}
+.custom-table tbody tr:nth-child(odd) {
+    background-color: #ffffff; /* Color blanco para filas impares */
+}
+
+/*-------------------ESTILOS PARA CUESTIONARIO-------------------*/
+#cuestionario {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+.pregunta {
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+.pregunta p {
+    font-weight: bold;
+}
+
+.pregunta input[type="radio"],
+.pregunta input[type="text"],
+.pregunta input[type="checkbox"],
+.pregunta select {
+    margin-top: 10px;
+}
+
+.respuesta-correcta {
+    font-style: italic;
+    color: blue;
+    margin-top: 10px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button#comprobar-cuestionario {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+button#reiniciar-cuestionario {
+    background-color: #f44336;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+#puntaje-cuestionario {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 20px;
+}
