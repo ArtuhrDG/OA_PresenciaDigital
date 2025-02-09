@@ -15,7 +15,7 @@ body {
 
 /* 📌 Contenedor Principal */
 .oa-container {
-    width: 1200px;  /* Fijo para evitar cambios de tamaño */
+    width: 1350px;  /* Fijo para evitar cambios de tamaño */
     height: 85vh;  /* Mantiene la altura proporcional */
     background: rgba(255, 255, 255, 0.868);
     border-radius: 20px;
@@ -406,16 +406,18 @@ h3 {
     color: #1b2735;   /* Color acorde a la paleta de la aplicación */
     cursor: pointer;
     z-index: 10;      /* Asegura que el botón esté por encima del contenido */
-  }
+}
   
-  .back-button:hover {
+.back-button:hover {
     color: #548aff;  /* Opcional: cambio de color al pasar el mouse para feedback visual */
-  }
-  
-  /* Estilos para las vistas de actividad */
-  .actividad-view {
-    margin-top: 20px;
-  }
+    background-color: #0076b8;
+   
+}
+
+/* Estilos para las vistas de actividad */
+.actividad-view {
+margin-top: 20px;
+}
 
   /* Estilos para la actividad HTML */
 .actividad-html-container {
