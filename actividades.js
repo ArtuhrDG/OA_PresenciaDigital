@@ -15,6 +15,11 @@ document.addEventListener("DOMContentLoaded", function() {
         loadWordWallActivity();
     });
 
+     document.getElementById("card-html_1").addEventListener("click", function() {
+        document.getElementById("seleccion-actividades").style.display = "none";
+        document.getElementById("actividad-html_1").style.display = "block";
+    });
+
     document.getElementById("back-html").addEventListener("click", function() {
         document.getElementById("actividad-html").style.display = "none";
         document.getElementById("seleccion-actividades").style.display = "flex";
@@ -27,6 +32,11 @@ document.addEventListener("DOMContentLoaded", function() {
 
     document.getElementById("back-wordwall").addEventListener("click", function() {
         document.getElementById("actividad-wordwall").style.display = "none";
+        document.getElementById("seleccion-actividades").style.display = "flex";
+    });
+
+     document.getElementById("back-html_1").addEventListener("click", function() {
+        document.getElementById("actividad-html_1").style.display = "none";
         document.getElementById("seleccion-actividades").style.display = "flex";
     });
 
