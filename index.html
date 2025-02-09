@@ -354,6 +354,13 @@
                             </div>
                             <div class="card-title">Seleccionar</div>
                         </div>
+                         <!-- Tarjeta para la Actividad WordWall -->
+                         <div class="card" id="card-wordwall">
+                            <div class="card-icon">
+                                <img src="img/cajas.jpg" alt="Actividad WordWall">
+                            </div>
+                            <div class="card-title">Abre la Caja</div>
+                        </div>
                     </div>
                     
                     <!-- Contenedor para la Actividad H5P (inicialmente oculto) -->
@@ -449,6 +456,19 @@
                         <audio id="audioCorrecto" src="https://www.myinstants.com/media/sounds/correct.mp3"></audio>
                         <audio id="audioIncorrecto" src="https://www.myinstants.com/media/sounds/wrong.swf.mp3"></audio>
                     
+                    </div>
+                     <!-- Contenedor para la Actividad WordWall(inicialmente oculto) -->
+                     <div id="actividad-wordwall" class="actividad-view" style="display:none; position: relative;">
+                        <button class="back-button" id="back-wordwall" aria-label="Regresar">&#8592;</button>
+                        <h3>Abre Cajas</h3>
+                        <p class="intro-paragraph">
+                            Selecciona una de las 10 cajas para descubrir la frase oculta y selecciona la respuesta correcta según corresponda, antes que se acabe el tiempo <br>
+                            Si seleccciona la respuesta incorrecta la caja se bloqueara y el tiempo no se reiniciara, hastq eu conteste correctamente otra caja. <br>
+                            <strong>Nota: </strong> para realizar esta actividad tenga en cuenta los conceptos aprendidos en la tematica de <strong>"Construcción y Gestión"</strong> en la sección de contenido.
+                            <br>
+                        </p>
+                        <!-- Contenido de la actividad WordWall -->
+                        <iframe style="max-width:100%" src="https://wordwall.net/es/embed/a2dd9b25a55e41ae8c008b87c6c1483a?themeId=41&templateId=30&fontStackId=21" width="1090" height="450" frameborder="0" allowfullscreen></iframe>
                     </div>
                     
                 </section>
