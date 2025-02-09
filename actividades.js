@@ -12,6 +12,7 @@ document.addEventListener("DOMContentLoaded", function() {
     document.getElementById("card-wordwall").addEventListener("click", function() {
         document.getElementById("seleccion-actividades").style.display = "none";
         document.getElementById("actividad-wordwall").style.display = "block";
+        loadWordWallActivity();
     });
 
     document.getElementById("back-html").addEventListener("click", function() {
@@ -41,6 +42,11 @@ document.addEventListener("DOMContentLoaded", function() {
         document.getElementById("reiniciar").style.display = "none";
     });
 });
+
+function loadWordWallActivity() {
+    const iframe = document.querySelector("#actividad-wordwall iframe");
+    iframe.src = iframe.src; // Reload the iframe by resetting the src attribute
+}
 
 function verificar() {
     const respuestasCorrectas = {
