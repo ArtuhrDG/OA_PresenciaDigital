@@ -97,3 +97,61 @@ function reiniciar() {
     }
     document.getElementById("puntaje").innerHTML = "";
 }
+// ---------------------- funciones para juego de memoria ------------------------------
+const conceptos = [
+    { termino: "LinkedIn", imagen: "linkedin_card.png" },
+    { termino: "Github", imagen: "github.png" },
+    { termino: "SEO", imagen: "seo.png" },
+    { termino: "Networking", imagen: "networking.png" }
+];
+
+let cartas = [...conceptos, ...conceptos];
+cartas = cartas.sort(() => Math.random() - 0.5);
+let seleccionadas = [];
+let intentos = 0;
+let parejasEncontradas = 0;
+
+const tablero = document.getElementById("tablero");
+const intentosSpan = document.getElementById("intentos");
+const mensaje = document.getElementById("mensaje");
+
+cartas.forEach((carta) => {
+    const div = document.createElement("div");
+    div.classList.add("carta");
+    div.dataset.valor = carta.termino;
+    
+    const img = document.createElement("img");
+    img.src = carta.imagen;
+    div.appendChild(img);
+    
+    div.onclick = () => voltearCarta(div);
+    tablero.appendChild(div);
+});
+
+function voltearCarta(carta) {
+    if (seleccionadas.length < 2 && !carta.classList.contains("visible")) {
+        carta.classList.add("visible");
+        seleccionadas.push(carta);
+    }
+    if (seleccionadas.length === 2) {
+        intentos++;
+        intentosSpan.textContent = intentos;
+        setTimeout(verificarPareja, 1000);
+    }
+}
+
+
+function verificarPareja() {
+    if (seleccionadas[0].dataset.valor === seleccionadas[1].dataset.valor) {
+        seleccionadas.forEach(carta => carta.classList.add("encontrada"));
+        parejasEncontradas++;
+        if (parejasEncontradas === conceptos.length) {
+            mensaje.textContent = " ✅✅¡Felicidades, has completado el juego! 👑👑";
+            mensaje.classList.remove("oculto");
+        }
+    } else {
+        seleccionadas.forEach(carta => carta.classList.remove("visible"));
+    }
+    seleccionadas = [];
+}
+
