@@ -361,6 +361,13 @@
                             </div>
                             <div class="card-title">Abre la Caja</div>
                         </div>
+                         <!-- Tarjeta para la Actividad en HTML - juego de memoria -->
+                        <div class="card" id="card-html_1">
+                            <div class="card-icon">
+                                <img src="img.memoria.png" alt="Actividad HTML">
+                            </div>
+                            <div class="card-title">Juego de memoria</div>
+                        </div>
                     </div>
                     
                     <!-- Contenedor para la Actividad H5P (inicialmente oculto) -->
@@ -471,6 +478,19 @@
                         <!-- Contenido de la actividad WordWall -->
                         <iframe style="max-width:100%" src="https://wordwall.net/es/embed/a2dd9b25a55e41ae8c008b87c6c1483a?themeId=41&templateId=30&fontStackId=21" width="1090" height="450" frameborder="0" allowfullscreen></iframe>
                         
+                    </div>
+                     <!-- Contenedor para la Actividad H5P (inicialmente oculto) Juego de memoria-->
+                    <div id="actividad-html_1" class="actividad-view" style="display:none; position: relative;">
+                        <button class="back-button" id="back-html_1" aria-label="Regresar">&#8592;</button>
+                        <h3>Juego de memoria</h3>
+                        <p class="intro-paragraph">
+                            Empareja los términos con sus definiciones.
+                        </p>
+                        <!-- Contenido de la actividad H5P -->
+                        <div class="tablero" id="tablero"></div>
+                        <p>Intentos: <span id="intentos">0</span></p>
+                        <p> <span id="mensaje"></span></p>
+
                     </div>
                     
                 </section>
