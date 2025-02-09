@@ -99,10 +99,10 @@ function reiniciar() {
 }
 // ---------------------- funciones para juego de memoria ------------------------------
 const conceptos = [
-    { termino: "LinkedIn", imagen: "linkedin_card.png" },
-    { termino: "Github", imagen: "github.png" },
-    { termino: "SEO", imagen: "seo.png" },
-    { termino: "Networking", imagen: "networking.png" }
+    { termino: "LinkedIn", imagen: "img.linkedin_card.png" },
+    { termino: "Github", imagen: "img.github.png" },
+    { termino: "SEO", imagen: "img.seo.png" },
+    { termino: "Networking", imagen: "img.networking.png" }
 ];
 
 let cartas = [...conceptos, ...conceptos];
