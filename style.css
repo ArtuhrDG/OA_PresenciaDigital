@@ -15,7 +15,7 @@ body {
 
 /* 📌 Contenedor Principal */
 .oa-container {
-    width: 1350px;  /* Fijo para evitar cambios de tamaño */
+    width: 1300px;  /* Fijo para evitar cambios de tamaño */
     height: 85vh;  /* Mantiene la altura proporcional */
     background: rgba(255, 255, 255, 0.868);
     border-radius: 20px;
