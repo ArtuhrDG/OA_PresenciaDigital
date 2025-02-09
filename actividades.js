@@ -9,6 +9,11 @@ document.addEventListener("DOMContentLoaded", function() {
         document.getElementById("actividad-h5p").style.display = "block";
     });
 
+    document.getElementById("card-wordwall").addEventListener("click", function() {
+        document.getElementById("seleccion-actividades").style.display = "none";
+        document.getElementById("actividad-wordwall").style.display = "block";
+    });
+
     document.getElementById("back-html").addEventListener("click", function() {
         document.getElementById("actividad-html").style.display = "none";
         document.getElementById("seleccion-actividades").style.display = "flex";
@@ -16,6 +21,11 @@ document.addEventListener("DOMContentLoaded", function() {
 
     document.getElementById("back-h5p").addEventListener("click", function() {
         document.getElementById("actividad-h5p").style.display = "none";
+        document.getElementById("seleccion-actividades").style.display = "flex";
+    });
+
+    document.getElementById("back-wordwall").addEventListener("click", function() {
+        document.getElementById("actividad-wordwall").style.display = "none";
         document.getElementById("seleccion-actividades").style.display = "flex";
     });
 
